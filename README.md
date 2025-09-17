@@ -1,3 +1,8 @@
-# CMSC 423: Fall 2025, Project 1 Sample
+# CMSC423 F25 Project 1 - FASTA Stats
 
-A sample skeleton for Project 1 (in Java)
+## Language
+This solution is written in **Rust**.
+
+## Resources Consulted
+- Rust official documentation: https://doc.rust-lang.org
+- `serde_json` crate documentation: https://docs.rs/serde_json/latest/serde_json/
